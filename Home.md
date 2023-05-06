@@ -1,6 +1,3 @@
-Welcome to the react-responsive-course-website wiki!
-![aboutusphone](https://user-images.githubusercontent.com/76042091/236644134-0c96ff04-53d9-4ea1-9d1a-da60cf0977fc.jpg)
-
 ![home](https://user-images.githubusercontent.com/76042091/236644137-35905aa2-0b29-4a0b-8f2f-bb84338fc04d.jpg)
 
 ![coursesweoffer](https://user-images.githubusercontent.com/76042091/236644138-0d7be3af-e242-4c93-bb41-b385a715f8a3.jpg)
