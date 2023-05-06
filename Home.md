@@ -18,9 +18,6 @@ Welcome to the react-responsive-course-website wiki!
 ![coursesphone](https://user-images.githubusercontent.com/76042091/236644148-3add59ac-4b7a-4281-881b-a64e46024fbf.jpg)
 
 ![ourglobalphone](https://user-images.githubusercontent.com/76042091/236644149-6536d0a6-9d73-4a94-94fb-bc945c113432.jpg)
-
 ![phone](https://user-images.githubusercontent.com/76042091/236644150-6f8b075c-f2a9-4a3b-a90d-b85145a16edf.jpg)
-
 ![ourfacmobile](https://user-images.githubusercontent.com/76042091/236644152-f7e32338-019b-40c0-abce-6539eed6376a.jpg)
-
 ![whatourstudentsasymobile](https://user-images.githubusercontent.com/76042091/236644153-d1ddc403-0187-489f-a879-3eecc44ad9c7.jpg)
